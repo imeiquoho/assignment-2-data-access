@@ -1,0 +1,20 @@
+# Visual Studio cache
+.vs/
+bin/
+obj/
+
+# Build artifacts
+*.user
+*.suo
+*.cache
+*.log
+
+# Temporary files
+*.vsidx
+*.vspx
+*.pdb
+*.tmp
+*.obj
+
+# JSON database created at runtime
+database.json
